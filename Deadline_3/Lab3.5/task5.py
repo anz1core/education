@@ -1,21 +1,18 @@
 import sys
 
 def create_list(n):
-    lst = [x**2 for x in range(n)]
-    return lst
+    return [x ** 2 for x in range(n + 1)]
 
 def create_gen(n):
-    gen = (x**2 for x in range(n))
-    return gen
+    return (x ** 2 for x in range(n + 1))
 
-# Вызов функции списка и генератора
-n = 1000000
-lst = create_list(n)
-gen = create_gen(n)
+if __name__ == "__main__":
+    n = 1_000_000
+    lst = create_list(n)
+    gen = create_gen(n)
 
-print(f"Размер списка: {sys.getsizeof(lst)} байт")
-print(f"Размер генератора: {sys.getsizeof(gen)} байт")
+    print(f"Размер списка: {sys.getsizeof(lst)} байт")
+    print(f"Размер генератора: {sys.getsizeof(gen)} байт")
 
-# Сложность по памяти (Space Complexity) у списка - O(n),
-# так как он хранит все квадраты чисел от 0 до N
-# А у генератора - O(1), так как он не хранит все значения в памяти одновременно, а генерирует их по запросу.
+# Память списка — O(n): квадраты хранятся одновременно.
+# Память генератора — O(1): квадраты вычисляются по одному.
