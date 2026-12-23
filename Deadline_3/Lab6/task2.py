@@ -29,12 +29,11 @@ class Vector:
         return self.x == other.x and self.y == other.y
 
 
-if __name__ == "__main__":
-    v1 = Vector(2, 3)
-    v2 = Vector(4, 1)
+v1 = Vector(2, 3)
+v2 = Vector(4, 1)
 
-    print(v1 + v2)
-    print(v1 - v2)
-    print(v1 * 3)
-    print(v1 * v2)
-    print(v1 == Vector(2, 3))
+print(v1 + v2)
+print(v1 - v2)
+print(v1 * 3)
+print(v1 * v2)
+print(v1 == Vector(2, 3))

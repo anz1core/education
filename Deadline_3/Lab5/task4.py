@@ -8,12 +8,11 @@ class Hero:
         target.health -= self.attack_power
 
 
-if __name__ == "__main__":
-    knight = Hero("Arthur", 100, 20)
-    rogue = Hero("Robin", 80, 15)
+knight = Hero("Arthur", 100, 20)
+rogue = Hero("Robin", 80, 15)
 
-    knight.strike(rogue)
-    rogue.strike(knight)
+knight.strike(rogue)
+rogue.strike(knight)
 
-    print(f"{knight.name}: {knight.health}")
-    print(f"{rogue.name}: {rogue.health}")
+print(f"{knight.name}: {knight.health}")
+print(f"{rogue.name}: {rogue.health}")

@@ -16,9 +16,8 @@ class BankAccount:
         return self.balance
 
 
-if __name__ == "__main__":
-    account = BankAccount("Ivanov", 100)
-    account.deposit(50)
-    account.withdraw(200)
-    account.withdraw(30)
-    print(account.get_balance())
+account = BankAccount("Ivanov", 100)
+account.deposit(50)
+account.withdraw(200)
+account.withdraw(30)
+print(account.get_balance())

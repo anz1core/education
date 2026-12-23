@@ -21,6 +21,5 @@ def animal_chorus(animals):
         animal.make_sound()
 
 
-if __name__ == "__main__":
-    animals = [Dog("Sharik"), Cat("Matroskin")]
-    animal_chorus(animals)
+animals = [Dog("Sharik"), Cat("Matroskin")]
+animal_chorus(animals)

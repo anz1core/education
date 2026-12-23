@@ -7,9 +7,8 @@ class Student:
         return self.average_score == 5
 
 
-if __name__ == "__main__":
-    student1 = Student("Denis", 4.5)
-    student2 = Student("Matvei", 5)
+student1 = Student("Denis", 4.5)
+student2 = Student("Matvei", 5)
 
-    print(student1.is_excellent())
-    print(student2.is_excellent())
+print(student1.is_excellent())
+print(student2.is_excellent())

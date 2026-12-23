@@ -16,8 +16,7 @@ class TaskManager:
             print(f"{task.description} - {task.priority}")
 
 
-if __name__ == "__main__":
-    manager = TaskManager()
-    manager.add_task("Купить хлеб", 1)
-    manager.add_task("Сделать домашку", 10)
-    manager.show_tasks()
+manager = TaskManager()
+manager.add_task("Купить хлеб", 1)
+manager.add_task("Сделать домашку", 10)
+manager.show_tasks()

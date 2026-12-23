@@ -13,9 +13,8 @@ class Person:
         return None
 
 
-if __name__ == "__main__":
-    person = Person("Ivan", 30)
-    person.age = -5
-    print(person.age)
-    print(person.name)
-    print(person.job)
+p = Person("Ivan", 30)
+p.age = -5
+print(p.age)
+print(p.name)
+print(p.job)

@@ -30,6 +30,5 @@ class Frange:
         return self._value_type(current)
 
 
-if __name__ == "__main__":
-    for x in Frange(1, 3, 0.5):
-        print(x)
+for x in Frange(1, 3, 0.5):
+    print(x)

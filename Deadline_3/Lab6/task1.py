@@ -11,7 +11,6 @@ class Book:
         return f"Book({self.title!r}, {self.author!r}, {self.year!r})"
 
 
-if __name__ == "__main__":
-    book = Book("1984", "George Orwell", 1949)
-    print(book)
-    print(repr(book))
+book = Book("1984", "George Orwell", 1949)
+print(book)
+print(repr(book))

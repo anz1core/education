@@ -12,8 +12,7 @@ class SmartList(list):
         return super().__getitem__(index)
 
 
-if __name__ == "__main__":
-    sl = SmartList([10, 20, 30])
-    print(sl[0])
-    print(sl[-1])
-    print(sl[-2])
+sl = SmartList([10, 20, 30])
+print(sl[0])
+print(sl[-1])
+print(sl[-2])

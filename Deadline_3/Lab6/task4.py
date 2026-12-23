@@ -11,6 +11,5 @@ class Timer:
         print(f"Время выполнения: {elapsed:.2f} сек")
 
 
-if __name__ == "__main__":
-    with Timer():
-        time.sleep(1.5)
+with Timer():
+    time.sleep(1.5)

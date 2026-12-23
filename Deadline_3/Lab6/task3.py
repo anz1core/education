@@ -6,7 +6,6 @@ class Multiplier:
         return self.factor * number
 
 
-if __name__ == "__main__":
-    by_5 = Multiplier(5)
-    print(by_5(10))
-    print(by_5(2))
+by_5 = Multiplier(5)
+print(by_5(10))
+print(by_5(2))
